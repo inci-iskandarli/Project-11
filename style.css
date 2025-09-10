@@ -1,0 +1,20 @@
+#logo{
+    
+     width: 150px;
+}
+
+.right_part{
+    width: 50%;
+    float: right;
+}
+
+#gumball{
+    width: 100px;
+}
+
+div{
+    display: inline;
+}
+
+
+
